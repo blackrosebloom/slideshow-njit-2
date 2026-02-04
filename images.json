@@ -1,0 +1,82 @@
+{
+    "images": [
+        {
+            "imgPath": "img/food/soup.jpg",
+            "imgLocation": "portugal",
+            "description": "hearty caldo verde soup",
+            "date": "12/16/2025"
+        },
+        {
+            "imgPath": "img/food/sardines.jpg",
+            "imgLocation": "portugal",
+            "description": "grilled sardines",
+            "date": "12/16/2025"
+        },
+        {
+            "imgPath": "img/places/francesinha.jpg",
+            "imgLocation": "portugal",
+            "description": "porto sandwich",
+            "date": "12/16/2025"
+        },
+        {
+            "imgPath": "img/food/cured meats.jpg",
+            "imgLocation": "portugal",
+            "description": "cured meats",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/places/hungary.jpg",
+            "imgLocation": "portugal",
+            "description": "bacalhau",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/bacalhau.jpg",
+            "imgLocation": "portugal",
+            "description": "cataplana",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/percebes.jpg",
+            "imgLocation": "portugal",
+            "description": "perebes",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/pastel de nata.jpg",
+            "imgLocation": "portugal",
+            "description": "pastel de nata",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/arroz coce.jpg",
+            "imgLocation": "portugal",
+            "description": "arroz coce",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/serradura.jpg",
+            "imgLocation": "portugal",
+            "description": "serradura",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/bolo rei.jpg",
+            "imgLocation": "portugal",
+            "description": "bolo rei",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/feijoada.jpg",
+            "imgLocation": "portugal",
+            "description": "feijoada",
+            "date": "12/18/2025"
+        },
+        {
+            "imgPath": "img/food/polvo a lagareiro.jpg",
+            "imgLocation": "portugal",
+            "description": "polvo a lagareiro",
+            "date": "12/18/2025"
+        }
+  ]
+}
